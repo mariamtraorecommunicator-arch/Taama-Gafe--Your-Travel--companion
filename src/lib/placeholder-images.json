@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "spark1",
+      "description": "Abstract geometric art",
+      "imageUrl": "https://images.unsplash.com/photo-1533135091724-62cc5402aa20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGdlb21ldHJpY3xlbnwwfHx8fDE3NzAzOTIwNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract geometric"
+    },
+    {
+      "id": "spark2",
+      "description": "Minimalist interior design",
+      "imageUrl": "https://images.unsplash.com/photo-1705321963943-de94bb3f0dd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtaW5pbWFsaXN0JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzcwMzk2MDMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist interior"
+    },
+    {
+      "id": "spark3",
+      "description": "Vibrant street photography",
+      "imageUrl": "https://images.unsplash.com/photo-1488034976201-ffbaa99cbf5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdHJlZXQlMjBwaG90b2dyYXBoeXxlbnwwfHx8fDE3NzAzNjMyMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street photography"
+    },
+    {
+      "id": "spark4",
+      "description": "Futuristic product design concept",
+      "imageUrl": "https://images.unsplash.com/photo-1674835257299-d94aeecde62f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmdXR1cmlzdGljJTIwcHJvZHVjdHxlbnwwfHx8fDE3NzAzOTYwMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic product"
+    },
+    {
+      "id": "spark5",
+      "description": "Nature-inspired branding materials",
+      "imageUrl": "https://images.unsplash.com/photo-1707214520179-314062070be5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxuYXR1cmUlMjBicmFuZGluZ3xlbnwwfHx8fDE3NzAzOTYwMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nature branding"
+    },
+    {
+      "id": "spark6",
+      "description": "Elegant typography layout",
+      "imageUrl": "https://images.unsplash.com/photo-1600484269056-a17ecd3cfb1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0eXBvZ3JhcGh5JTIwbGF5b3V0fGVufDB8fHx8MTc3MDM5NjAzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "typography layout"
+    }
+  ]
 }
